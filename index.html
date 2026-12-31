@@ -1,0 +1,84 @@
+<html>
+<head>
+    <title>Website Menu Styles</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .box {
+            border: 1px solid black;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        .block {
+            background-color: lavender;
+        }
+
+        .inline {
+            background-color: lightgreen;
+        }
+
+        .inlineblock {
+            background-color: pink;
+        }
+
+        span {
+            background-color: blue;
+            color: white;
+            padding: 5px;
+            width: 70px;
+            height: 25px;
+        }
+
+        .block span {
+            display: block;
+        }
+
+        .inline span {
+            display: inline;
+        }
+
+        .inlineblock span {
+            display: inline-block;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Website Menu Styles</h2>
+
+    <div class="box block">
+        <b>display: block</b><br><br>
+        <span>Home</span>
+        <span>About</span>
+        <span>Contact</span>
+        <p>Items appear one below another.</p>
+    </div>
+
+    <div class="box inline">
+        <b>display: inline</b><br><br>
+        <span>Home</span>
+        <span>About</span>
+        <span>Contact</span>
+        <p>Items appear in one line.</p>
+    </div>
+
+    <div class="box inlineblock">
+        <b>display: inline-block</b><br><br>
+        <span>Home</span>
+        <span>About</span>
+        <span>Contact</span>
+        <p>Items appear in one line with equal size.</p>
+    </div>
+
+</body>
+</html>
